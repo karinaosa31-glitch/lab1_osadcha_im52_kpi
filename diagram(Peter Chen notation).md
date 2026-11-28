@@ -40,7 +40,6 @@ flowchart TD
     %% Атрибути book (Овали)
     b_id(["b̲o̲o̲k̲_̲i̲d̲"]):::attr --- BOOK
     b_title([title]):::attr --- BOOK
-    b_genre([genre]):::attr --- BOOK
     b_isbn([ISBN]):::attr --- BOOK
     b_year([year_of_publication]):::attr --- BOOK
     b_pages([pages_count]):::attr --- BOOK
