@@ -11,7 +11,6 @@ erDiagram
     book {
         SERIAL book_id PK
         TEXT title
-        TEXT genre
         TEXT ISBN UK
         INT year_of_publication
         INT pages_count
